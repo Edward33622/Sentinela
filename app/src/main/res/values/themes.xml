@@ -139,6 +139,32 @@
         <item name="android:textSize">17sp</item>
     </style>
 
+    <!-- Botón circular flotante sobre el mapa (barra superior) -->
+    <style name="Sentinela.BotonFlotante" parent="">
+        <item name="android:background">@drawable/bg_circle_white</item>
+        <item name="android:elevation">6dp</item>
+        <item name="android:outlineProvider">background</item>
+    </style>
+
+    <!-- Botones grandes del panel inferior (ACTIVAR SOS y Modo Discreto): mismo tamaño y forma -->
+    <style name="Sentinela.BotonInferior" parent="Widget.Material3.Button">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:autoSizeTextType">uniform</item>
+        <item name="android:autoSizeMinTextSize">11sp</item>
+        <item name="android:autoSizeMaxTextSize">16sp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:elevation">5dp</item>
+        <item name="cornerRadius">@dimen/radius_button</item>
+    </style>
+
     <style name="Sentinela.ActionButton" parent="Widget.Material3.Button">
         <item name="android:minHeight">56dp</item>
         <item name="android:insetTop">0dp</item>
